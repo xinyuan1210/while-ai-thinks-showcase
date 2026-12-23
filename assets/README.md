@@ -1,4 +1,4 @@
-# Screenshots Placeholder
+# Application Screenshots
 
 Add anonymized screenshots of the application here:
 

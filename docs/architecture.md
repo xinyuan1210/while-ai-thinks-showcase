@@ -1,13 +1,13 @@
 # System Architecture
 
-> High-level architectural overview of **while ai thinks** for portfolio showcase purposes. Replace any generic service names below with the exact stack used in the original team repository if different.
+> High-level architectural overview of **while ai thinks** for portfolio showcase purposes.
 
 ```mermaid
 flowchart LR
-    Client["Web Client (Frontend)"] -->|REST JSON| API["Backend API Server"]
+    Client["Web Client (Frontend)"] -->|REST JSON| API["Backend API Server (Node.js)"]
     API --> Auth["Auth / Registration Module"]
     API --> Posts["Posts & Interactions (Like / Report)"]
-    Auth --> DB[("Relational Database")]
+    Auth --> DB[("MySQL Database")]
     Posts --> DB
 ```
 

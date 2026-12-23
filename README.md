@@ -2,8 +2,8 @@
 
 Portfolio showcase repository documenting my contributions to **while ai thinks**, a collaborative full-stack & database web project originally hosted under a teammate's GitHub account.
 
-> **Original Repository:** *\[Add teammate's GitHub repo URL here\]*
-> **Co-developers:** *\[Teammate 1\]*, *\[Teammate 2\]*, *\[Teammate 3\]* (and Shayne C. / `xinyuan1210`)
+> **Original Repository:** [https://github.com/Chester-RR/DBMS_Final_project](https://github.com/Chester-RR/DBMS_Final_project)
+> **Co-developers:** 蔡承宏, 黃柏淵 (and Shayne C. / `xinyuan1210`)
 
 ---
 
@@ -20,8 +20,8 @@ Portfolio showcase repository documenting my contributions to **while ai thinks*
 
 ## 3. Tech Stack
 
-- **API / Backend:** RESTful APIs *(fill in exact framework, e.g., Node.js/Express or Flask/Django)*
-- **Database:** Relational Database *(fill in exact engine, e.g., PostgreSQL / MySQL / SQLite)*
+- **API / Backend:** Node.js (RESTful APIs)
+- **Database:** MySQL
 - **Docs & Diagrams:** Markdown, Mermaid
 
 ## 4. How to Explore / Screenshots
@@ -30,5 +30,3 @@ Portfolio showcase repository documenting my contributions to **while ai thinks*
 - Entity-Relationship Diagram (ERD) → [`docs/erd.md`](docs/erd.md)
 - API Specification & Debugging Notes → [`docs/api-overview.md`](docs/api-overview.md)
 - Application Screenshots → [`assets/README.md`](assets/README.md)
-
-*Note: Please update the bracketed placeholders (original repo URL, co-developer names, exact framework/DB engine, and screenshots) before making this repository public.*

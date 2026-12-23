@@ -1,6 +1,6 @@
 # Entity-Relationship Diagram (ERD)
 
-> Simplified conceptual ERD highlighting the tables supporting user registration, posts, likes, and reports. Adjust column names to match your original repo schema exactly before publishing.
+> Simplified conceptual ERD highlighting the tables supporting user registration, posts, likes, and reports.
 
 ```mermaid
 erDiagram
